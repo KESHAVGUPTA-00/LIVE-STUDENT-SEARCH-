@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKIT College | Admin Student Portal</title>
+    <meta name="description" content="A polished college administration portal for student internship allocation and live search." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="access-gate" id="accessGate">
+      <div class="access-card">
+        <p class="eyebrow">College Administrative Access</p>
+        <h1>Welcome to the SKIT Student Portal</h1>
+        <p>Only approved college administrators can view the student directory. Enter your unique ID to continue.</p>
+        <div class="access-form">
+          <input id="accessIdInput" type="text" placeholder="Example: KESHAV101" autocomplete="off" />
+          <button id="accessBtn" type="button">Access Portal</button>
+        </div>
+        <p id="accessMessage" class="access-message">Valid ID range: KESHAV101 to KESHAV200</p>
+      </div>
+    </div>
+
+    <div class="page-shell locked" id="pageShell">
+      <header class="navbar">
+        <a class="brand" href="#home">
+          <span class="brand-mark">S</span>
+          <span>SKIT Portal</span>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#students">Students</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Demo College Project</p>
+            <h1>Discover student internship records instantly.</h1>
+            <p class="hero-text">
+              Browse a complete college directory with live search, branch-based filters, and animated presentation designed for administrative use.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#students">Open Student Directory</a>
+              <a class="btn btn-secondary" href="#about">View Features</a>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <strong data-target="50">0</strong>
+                <span>Student records</span>
+              </div>
+              <div class="stat-card">
+                <strong data-target="100">0</strong>
+                <span>Project topics</span>
+              </div>
+              <div class="stat-card">
+                <strong data-target="24">0</strong>
+                <span>Department entries</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="visual-card">
+              <div class="visual-ring"></div>
+              <div class="visual-badge">Admin Ready</div>
+              <h3>Campus Directory</h3>
+              <p>“A professional portal for searching student data, projects, branches, and roll numbers with ease.”</p>
+              <ul>
+                <li>Real-time filters</li>
+                <li>Dark and light themes</li>
+                <li>Mobile and desktop layout</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="students">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Student Directory</p>
+            <h2>Search and explore student records</h2>
+            <p>Use the live search bar to find students by name, roll number, branch, or project topic.</p>
+          </div>
+
+          <div class="search-shell reveal">
+            <div class="search-bar">
+              <input id="searchInput" type="text" placeholder="Search by name, roll number, branch, or project" autocomplete="off" />
+              <button id="clearBtn" type="button">Clear</button>
+            </div>
+            <div id="chipGroup" class="chip-group"></div>
+            <div id="resultCount" class="result-count">Showing 0 students</div>
+          </div>
+
+          <div id="studentList" class="student-list"></div>
+        </section>
+
+        <section class="section about-section" id="about">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Why this portal</p>
+            <h2>Built for a seamless college administration experience</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <h3>Fast access</h3>
+              <p>Find students quickly using live search and roll number filters.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Elegant UI</h3>
+              <p>Choose between dark and light themes with a refined visual experience.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Responsive design</h3>
+              <p>The portal adapts smoothly to desktop and mobile screens.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section cta-section reveal" id="contact">
+          <h2>Designed for SKIT college administration</h2>
+          <p>Use the portal to browse internship allocation data and student project records with confidence.</p>
+          <a class="btn btn-primary" href="#home">Back to Top</a>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© 2026 Demo College Project • SKIT College • Licensed for administrative use only.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
